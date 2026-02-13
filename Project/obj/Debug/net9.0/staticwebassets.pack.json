@@ -1,0 +1,401 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\img\\1.jpeg",
+      "PackagePath": "staticwebassets\\img\\1.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\img\\10.jpeg",
+      "PackagePath": "staticwebassets\\img\\10.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\img\\11.jpeg",
+      "PackagePath": "staticwebassets\\img\\11.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\img\\12.jpeg",
+      "PackagePath": "staticwebassets\\img\\12.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\img\\13.jpeg",
+      "PackagePath": "staticwebassets\\img\\13.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\img\\14.jpeg",
+      "PackagePath": "staticwebassets\\img\\14.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\img\\15.jpeg",
+      "PackagePath": "staticwebassets\\img\\15.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\img\\16.jpeg",
+      "PackagePath": "staticwebassets\\img\\16.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\img\\17.jpeg",
+      "PackagePath": "staticwebassets\\img\\17.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\img\\18.jpeg",
+      "PackagePath": "staticwebassets\\img\\18.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\img\\19.jpeg",
+      "PackagePath": "staticwebassets\\img\\19.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\img\\2.jpeg",
+      "PackagePath": "staticwebassets\\img\\2.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\img\\20.jpeg",
+      "PackagePath": "staticwebassets\\img\\20.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\img\\3.jpeg",
+      "PackagePath": "staticwebassets\\img\\3.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\img\\4.jpeg",
+      "PackagePath": "staticwebassets\\img\\4.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\img\\5.jpeg",
+      "PackagePath": "staticwebassets\\img\\5.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\img\\6.jpeg",
+      "PackagePath": "staticwebassets\\img\\6.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\img\\7.jpeg",
+      "PackagePath": "staticwebassets\\img\\7.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\img\\8.jpeg",
+      "PackagePath": "staticwebassets\\img\\8.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\img\\9.jpeg",
+      "PackagePath": "staticwebassets\\img\\9.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\img\\Production.jpg",
+      "PackagePath": "staticwebassets\\img\\Production.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\img\\Shirts1.jpeg",
+      "PackagePath": "staticwebassets\\img\\Shirts1.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\img\\Shirts2.jpeg",
+      "PackagePath": "staticwebassets\\img\\Shirts2.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\img\\Socks1.jpeg",
+      "PackagePath": "staticwebassets\\img\\Socks1.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\img\\Socks2.jpeg",
+      "PackagePath": "staticwebassets\\img\\Socks2.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\img\\YASONE TEKSTIL - 10002 - EN -  IA2 .jpg",
+      "PackagePath": "staticwebassets\\img\\YASONE TEKSTIL - 10002 - EN -  IA2 .jpg"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\img\\YASONE TEKSTIL - 14001 - EN -  IA2 .jpg",
+      "PackagePath": "staticwebassets\\img\\YASONE TEKSTIL - 14001 - EN -  IA2 .jpg"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\img\\YASONE TEKSTIL - 45001 - EN - IA2 .jpg",
+      "PackagePath": "staticwebassets\\img\\YASONE TEKSTIL - 45001 - EN - IA2 .jpg"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\img\\YASONE TEKSTIL - 9001 - EN - IA2 .jpg",
+      "PackagePath": "staticwebassets\\img\\YASONE TEKSTIL - 9001 - EN - IA2 .jpg"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\img\\Yasone logo.png",
+      "PackagePath": "staticwebassets\\img\\Yasone logo.png"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\img\\logo.png",
+      "PackagePath": "staticwebassets\\img\\logo.png"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\jquery\\dist\\jquery.slim.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.slim.js"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\jquery\\dist\\jquery.slim.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.slim.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Hskar\\OneDrive\\Masaüstü\\WebProgram\\Project\\wwwroot\\lib\\jquery\\dist\\jquery.slim.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.slim.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.Project.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.Project.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.build.Project.props",
+      "PackagePath": "build\\Project.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildMultiTargeting.Project.props",
+      "PackagePath": "buildMultiTargeting\\Project.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildTransitive.Project.props",
+      "PackagePath": "buildTransitive\\Project.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

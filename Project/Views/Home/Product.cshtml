@@ -1,0 +1,29 @@
+
+@{
+    ViewData["Title"] = "Products";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container my-5">
+    <h2 class="mb-4">Our Shirts</h2>
+    <div class="row g-4">
+        @foreach (var item in Model)
+        {
+            <div class="col-md-4">
+                <div class="card h-100 position-relative shadow-sm">
+                    <span class="badge bg-success badge-custom">New</span>
+                    <img src="@(Url.Content(item.ImageUrl))" class="card-img-top" alt="@item.Title" />
+                    <div class="card-body">
+                        <h5 class="card-title">@item.Title</h5>
+                        <p class="card-text">
+                            @item.Description
+                        </p>
+                        <a href="/Home/Contact?product=@item.Title" class="btn btn-primary w-100">
+                            Get a Quote
+                        </a>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+</div>

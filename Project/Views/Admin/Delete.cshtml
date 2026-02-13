@@ -1,0 +1,31 @@
+@model Project.Models.Yasone 
+@{
+    ViewData["Title"] = "Delete Product";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container border rounded shadow p-5 mt-3">
+<h2 class="text-danger">Delete Product</h2>
+<h4 class="mb-3">Are you sure?</h4>
+<div class="border p-3 mb-4">
+    <dl class="row">
+        <dt class="col-sm-3">Title</dt>
+        <dd class="col-sm-9">@Model.Title</dd>
+
+        <dt class="col-sm-3">Description</dt>
+        <dd class="col-sm-9">@Model.Description</dd>
+
+        <dt class="col-sm-3">Category</dt>
+        <dd class="col-sm-9">@Model.Category</dd>
+
+        <dt class="col-sm-3">ImageUrl</dt>
+        <dd class="col-sm-9"><img src="@Model.ImageUrl" width="150" /></dd>
+    </dl>
+
+    <form asp-action="Delete" method="post">
+        <input type="hidden" asp-for="Id" />
+        <button type="submit" class="btn btn-lg hero-btn">Delete</button>
+        <a asp-controller="Admin" asp-action="Index" class="btn btn-lg hero-btn">Cancel</a>
+    </form>
+</div>
+</div>

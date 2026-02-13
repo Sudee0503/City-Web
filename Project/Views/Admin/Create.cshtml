@@ -1,0 +1,39 @@
+@model Project.Models.Yasone 
+
+@{
+    ViewData["Title"] = "Create New Product";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+
+<div class="container border rounded shadow p-5 mt-3">
+<h2>Create New Product</h2>
+<form asp-action="Create" method="post">
+    <div class="mb-3">
+        <label asp-for="Title" class="form-label">Title</label>
+        <input asp-for="Title" class="form-control" />
+        <span asp-validation-for="Title" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Description" class="form-label">Description</label>
+        <textarea asp-for="Description" class="form-control"></textarea>
+        <span asp-validation-for="Description" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="ImageUrl" class="form-label">ImageUrl</label>
+        <input asp-for="ImageUrl" class="form-control" />
+        <span asp-validation-for="ImageUrl" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Category" class="form-label">Category</label>
+        <input asp-for="Category" class="form-control" />
+        <span asp-validation-for="Category" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-lg hero-btn">Create</button>
+    <a asp-controller="Admin" asp-action="Index" class="btn btn-lg hero-btn">Cancel</a>
+</form>
+</div>

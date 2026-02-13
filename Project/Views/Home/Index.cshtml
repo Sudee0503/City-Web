@@ -1,0 +1,170 @@
+﻿@{
+    ViewData["Title"] = "Home";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<section
+    class="hero-section position-relative d-flex align-items-center justify-content-center"
+    style="min-height: 80vh; background: url('/img/Production.jpg') center/cover no-repeat;"
+>
+    <div class="hero-overlay"></div>
+    <div class="container position-relative z-2 text-center">
+        <h1 class="display-2 fw-bold hero-title">YASONE TEXTILE</h1>
+        <p class="lead mx-auto" style="max-width: 900px; font-weight: 500">
+          We specialize in delivering premium quality aparel to meet the
+          evolving needs of the global textile industry. With years of
+          experience in fabric production, yarn development, and custom textile
+          design, our company is committed to sustainable manufacturing and
+          innovative solutions. Whether you’re seeking high-end fashion fabrics,
+          durable materials for industrial use, or eco-friendly textile
+          products, Yasone Textile is your trusted partner. We believe in
+          combining quality craftsmanship with modern technology to produce
+          textiles that truly stand out.        
+        </p>
+        <a asp-controller="Home" asp-action="About" class="btn btn-lg hero-btn">Learn More</a>
+    </div>
+</section>
+
+<section id="products" class="py-5 bg-light">
+    <div class="container border rounded shadow p-5">
+        <h2 class="mb-5 text-center fw-bold">Our Products</h2>
+        <div class="row align-items-center">
+            <div class="col-md-6 mb-4">
+                <div id="productCarousel" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-inner rounded shadow-sm">
+                        <div class="carousel-item active">
+                            <img src="/img/Shirts1.jpeg" class="d-block w-100" alt="Shirts" />
+                        </div>
+                        <div class="carousel-item">
+                            <img src="/img/Socks1.jpeg" class="d-block w-100" alt="Socks" />
+                        </div>
+                        <div class="carousel-item">
+                            <img src="/img/Shirts2.jpeg" class="d-block w-100" alt="Shirt" />
+                        </div>
+                        <div class="carousel-item">
+                            <img src="/img/Socks2.jpeg" class="d-block w-100" alt="Socks" />
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#productCarousel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon"></span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#productCarousel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon"></span>
+                    </button>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <h4 class="fw-bold mb-3">Explore Our Premium Textile Collection</h4>
+                <p class="mb-5 mx-auto" style="max-width: 700px">
+              Discover our range of high-quality textile products designed to
+              meet the needs of both fashion and industrial sectors. Our
+              collection includes eco-friendly organic cotton fabrics for
+              softness and sustainability, durable denim materials perfect for
+              long-lasting wear, and vibrant printed textiles that bring
+              creativity to every design. At Yasone Textile, we combine modern
+              technology with traditional craftsmanship, ensuring excellence in
+              fabric production. We prioritize sustainable manufacturing to
+              deliver premium fabrics that support a greener future. Whether
+              you're a designer, manufacturer, or wholesaler, Yasone Textile is
+              your trusted partner for reliable, innovative, and eco-conscious
+              textile solutions.                
+            </p>
+                <a asp-controller="Home" asp-action="Product" class="btn btn-lg hero-btn">See More</a>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="services" class="py-5 text-center bg-light">
+    <div class="container border rounded shadow p-4">
+        <h2 class="fw-bold mb-4">Our Services</h2>
+        <p class="mb-5 mx-auto" style="max-width: 700px">
+          We offer a wide range of textile services tailored
+          to meet evolving industry needs. From modern design & collection
+          planning to fabric development and professional branding support, we
+          ensure every detail aligns with your goals. We also provide efficient
+          and secure global transport solutions for fast delivery.        
+        </p>
+        <div class="row">
+            <div class="col-md-3 mb-4">
+                <div class="p-3 border rounded shadow-sm h-100">
+                    <i class="fas fa-th-large fa-2x text-warning mb-2"></i>
+                    <h5>Design & Collection</h5>
+                    <p class="small">Creative seasonal fabric collections to inspire your brand.</p>
+                </div>
+            </div>
+            <div class="col-md-3 mb-4">
+                <div class="p-3 border rounded shadow-sm h-100">
+                    <i class="fas fa-cogs fa-2x text-warning mb-2"></i>
+                    <h5>Fabric Development</h5>
+                    <p class="small">Tailored textile innovations to fit your product needs.</p>
+                </div>
+            </div>
+            <div class="col-md-3 mb-4">
+                <div class="p-3 border rounded shadow-sm h-100">
+                    <i class="fas fa-lightbulb fa-2x text-warning mb-2"></i>
+                    <h5>Branding</h5>
+                    <p class="small">Strong identity support to enhance product recognition.</p>
+                </div>
+            </div>
+            <div class="col-md-3 mb-4">
+                <div class="p-3 border rounded shadow-sm h-100">
+                    <i class="fas fa-shipping-fast fa-2x text-warning mb-2"></i>
+                    <h5>Transport</h5>
+                    <p class="small">Reliable, on-time delivery worldwide with logistic care.</p>
+                </div>
+            </div>
+        </div>
+        <div class="d-flex justify-content-center mt-4">
+            <a asp-controller="Home" asp-action="Service" class="btn btn-lg hero-btn">See More</a>
+        </div>
+    </div>
+</section>
+<section class="contact py-5 bg-light" id="contact">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-md-10 p-4 bg-white rounded border shadow-sm">
+                <div class="row">
+                    <div class="col-md-6 mb-4 mb-md-0">
+                        <h4 class="mb-2">Address</h4>
+                        <hr class="contact-hr mb-3" style="width: 60px; border: 2px solid #edc975; opacity: 1; margin-top: 0;" />
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3008.81685451189!2d28.873694075968373!3d41.051134016784964!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14cabaa4bcfe8009%3A0x9d8b8fa6d36640b9!2sKemer%2C%20902.%20Sk.%20No%3A1%20D%3A2%2C%2034230%20Esenler%2F%C4%B0stanbul!5e0!3m2!1str!2str!4v1747507657670!5m2!1str!2str"
+                            width="100%"
+                            height="200"
+                            style="border: 1px solid #bfc1c2; border-radius: 8px; box-shadow: 0 2px 8px #060f1a1a;"
+                            allowfullscreen=""
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                        ></iframe>
+                        <p class="mb-1"><strong>Yasone Tekstil Ticaret Ltd. Şti.</strong></p>
+                        <p class="mb-1">Kemer Mah. 902. sk. No:1 D:2 <br />Esenler Istanbul 34230 Türkiye</p>
+                        <p class="mb-1"><strong>Phone :</strong> <a href="tel:+905302819996" class="text-muted" style="text-decoration: none">+90 530 281 99 96</a></p>
+                        <p class="mb-1"><strong>Email :</strong> <a href="mailto:info@yasone.com" class="text-muted" style="text-decoration: none">info@yasone.com</a></p>
+                    </div>
+
+                    <div class="col-md-6">
+                        <h4 class="mb-2">Contact Form</h4>
+                        <hr class="contact-hr mb-3" style="width: 60px; border: 2px solid #edc975; opacity: 1; margin-top: 0;" />
+                        <form>
+                            <div class="row g-2 mb-3">
+                                <div class="col">
+                                    <input type="text" name="name" required class="form-control" placeholder="Name" id="name" />
+                                </div>
+                                <div class="col">
+                                    <input type="text" name="subject" required class="form-control" placeholder="Subject" id="subject" />
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <input type="email" name="email" required class="form-control" placeholder="Email" id="email" />
+                            </div>
+                            <div class="mb-3">
+                                <textarea class="form-control" rows="4" placeholder="Message" name="message" id="message"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-lg hero-btn w-100">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

@@ -1,0 +1,40 @@
+@model IEnumerable<Project.Models.Yasone>  
+
+@{
+    ViewData["Title"] = "Product List";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container border rounded shadow p-5 mt-3">
+<h2>Product List</h2>
+<div class="d-flex justify-content-between mb-3">
+<a asp-action="Create" class="btn btn-lg hero-btn">Create New Product</a>
+</div>
+
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>Title</th>
+            <th>Description</th>
+            <th>Image</th>
+            <th>Category</th>
+            <th>Transactions</th>
+        </tr>
+    </thead>
+    <tbody>
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.Title</td>
+            <td>@item.Description</td>
+            <td><img src="@item.ImageUrl" style="width:100px; height:auto;"  /></td>
+            <td>@item.Category</td>
+            <td>
+                <a asp-controller="Admin" asp-action="Edit" asp-route-id="@item.Id" class="btn btn-lg hero-btn">Edit</a>
+                <a asp-controller="Admin" asp-action="Delete" asp-route-id="@item.Id" class="btn btn-lg hero-btn">Delete</a>
+            </td>
+        </tr>
+    }
+    </tbody>
+</table>
+</div>
